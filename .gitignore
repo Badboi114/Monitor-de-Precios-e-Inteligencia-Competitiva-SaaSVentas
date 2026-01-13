@@ -1,0 +1,80 @@
+# Gitignore para Monitor de Precios E-commerce
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# Logs
+logs/*.log
+logs/*.txt
+!logs/.gitkeep
+
+# Base de Datos
+data/*.db
+data/*.db-journal
+!data/.gitkeep
+!data/productos_monitorear.csv
+
+# Tableau
+dashboards/data/*.csv
+dashboards/data/*.json
+!dashboards/data/.gitkeep
+dashboards/*.twb
+dashboards/*.twbx
+dashboards/*.hyper
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Configuración sensible
+config/secrets.yaml
+.env
+
+# Temporal
+temp/
+tmp/
+*.tmp
+
+# Jupyter Notebooks checkpoints
+.ipynb_checkpoints/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Chrome Driver
+chromedriver.exe
+geckodriver.exe

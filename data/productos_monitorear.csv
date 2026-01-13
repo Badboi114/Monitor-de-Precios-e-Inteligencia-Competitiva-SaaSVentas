@@ -1,0 +1,6 @@
+nombre,categoria,marca,modelo,sku_interno,precio_actual,url_amazon,url_elcorteingles,url_mediamarkt
+iPhone 15 Pro 256GB,Smartphones,Apple,iPhone 15 Pro,APL-IP15P-256,1199.00,https://www.amazon.es/dp/B0CHXB8W4Y,,
+Samsung Galaxy S24 Ultra 512GB,Smartphones,Samsung,Galaxy S24 Ultra,SAM-GS24U-512,1399.00,,,https://www.mediamarkt.es/es/product/_samsung-galaxy-s24-ultra-1486595.html
+MacBook Air M3 13 256GB,Portátiles,Apple,MacBook Air M3,APL-MBA-M3-256,1299.00,https://www.amazon.es/dp/B0CX234RBC,,
+Sony WH-1000XM5 Auriculares,Auriculares,Sony,WH-1000XM5,SNY-WH1000XM5,349.00,https://www.amazon.es/dp/B0BZD2L65R,,
+iPad Pro 12.9 M2 256GB,Tablets,Apple,iPad Pro 12.9 M2,APL-IPP-M2-256,1249.00,,https://www.elcorteingles.es/electronica/A44799659-ipad-pro-129-wifi-256gb-gris-espacial/,

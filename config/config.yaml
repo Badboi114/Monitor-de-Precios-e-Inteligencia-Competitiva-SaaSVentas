@@ -1,0 +1,92 @@
+# Configuración del Monitor de Precios - E-commerce España
+
+# Base de Datos
+database:
+  path: "data/precios_historicos.db"
+  backup_enabled: true
+  backup_frequency_days: 7
+
+# Web Scraping
+scraping:
+  user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+  timeout_seconds: 30
+  retry_attempts: 3
+  delay_between_requests: 2  # segundos
+  
+  # Competidores a monitorear
+  competidores:
+    - nombre: "Amazon España"
+      url_base: "https://www.amazon.es"
+      selector_precio: ".a-price-whole"
+      activo: true
+      
+    - nombre: "El Corte Inglés"
+      url_base: "https://www.elcorteingles.es"
+      selector_precio: ".price"
+      activo: true
+      
+    - nombre: "MediaMarkt"
+      url_base: "https://www.mediamarkt.es"
+      selector_precio: ".price-current"
+      activo: true
+
+# Productos a Monitorear (Ejemplo: Electrónica)
+productos:
+  categorias:
+    - nombre: "Smartphones"
+      prioridad: "alta"
+      
+    - nombre: "Portátiles"
+      prioridad: "alta"
+      
+    - nombre: "Tablets"
+      prioridad: "media"
+      
+    - nombre: "Auriculares"
+      prioridad: "media"
+
+# Sistema de Alertas
+alertas:
+  umbral_diferencia_precio: 5  # porcentaje
+  
+  tipos:
+    critica:
+      color: "#FF0000"
+      condicion: "competidor > 10% más barato"
+      
+    advertencia:
+      color: "#FFA500"
+      condicion: "competidor 5-10% más barato"
+      
+    oportunidad:
+      color: "#00FF00"
+      condicion: "nuestro precio es competitivo"
+
+# Automatización
+automatizacion:
+  enabled: true
+  frecuencia_scraping: "0 */6 * * *"  # Cada 6 horas (cron)
+  hora_reporte_diario: "08:00"
+  
+# Email (Opcional)
+email:
+  enabled: false
+  smtp_server: "smtp.gmail.com"
+  smtp_port: 587
+  from_email: "monitor@tutienda.es"
+  to_emails:
+    - "gerente@tutienda.es"
+    - "marketing@tutienda.es"
+
+# Tableau Integration
+tableau:
+  export_csv: true
+  export_path: "dashboards/data/"
+  refresh_frequency_minutes: 30
+  
+# Logging
+logging:
+  level: "INFO"
+  log_file: "logs/monitor_precios.log"
+  max_file_size_mb: 10
+  backup_count: 5

@@ -1,0 +1,12 @@
+# Logs directory
+# Los archivos de log se generan automáticamente
+
+# Estructura de logs:
+# - monitor_precios_YYYY-MM-DD.log (logs principales)
+# - scraper.log (logs del scraper)
+# - database.log (logs de base de datos)
+# - comparador.log (logs del comparador)
+# - alertas.log (logs de alertas)
+# - reporte_alertas_*.txt (reportes de texto)
+
+# Este archivo mantiene el directorio en Git
